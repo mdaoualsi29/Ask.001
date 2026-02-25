@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../New folder/index.html"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../ASK.3"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Ask001"
+	}
+}
